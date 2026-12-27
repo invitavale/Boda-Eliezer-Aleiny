@@ -10,13 +10,8 @@ $$("[data-novio]").forEach(e => e.textContent = D.novio);
 $("[data-corta]").textContent = fecha.toLocaleDateString("es-DO", { ...RD, day: "2-digit", month: "2-digit", year: "numeric" }).replace(/\//g, " · ");
 const larga = fecha.toLocaleDateString("es-DO", { ...RD, weekday: "long", day: "numeric", month: "long", year: "numeric" }).replace(",", "");
 $("[data-larga]").textContent = larga[0].toUpperCase() + larga.slice(1);
-const dia = fecha.toLocaleDateString("es-DO", { ...RD, weekday: "long" }); $("[data-dia]").textContent = `${dia[0].toUpperCase() + dia.slice(1)}, ${D.lugares[0].inicio}`;
-$("#lista-lugares").innerHTML = D.lugares.map(l => `
-  <article class="evento">
-    <div class="arco rv"><img src="${esc(l.img)}" alt="" loading="lazy"></div>
-    <h2 class="script rv">${esc(l.titulo)}</h2>
-    <p class="hora rv">${esc(l.hora)}</p>
-  </article>`).join("");
+const dia = fecha.toLocaleDateString("es-DO", { ...RD, weekday: "long" }); $("[data-dia]").textContent = `${dia[0].toUpperCase() + dia.slice(1)}, ${D.inicio}`;
+$("#hora-ceremonia").textContent = D.ceremonia; $("#hora-inicio").textContent = D.inicio;
 $("#sitio").textContent = D.sitio;
 if (D.direccion) { $("#direccion").textContent = D.direccion; $("#direccion").hidden = false; }
 if (D.maps) { $("#btn-mapa").href = D.maps; $("#btn-mapa").hidden = false; }
