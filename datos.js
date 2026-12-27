@@ -5,7 +5,7 @@ const DATOS = {
   novia: "Aleiny",
   sitio: "Our Home Zudelyn",
   direccion: "Santo Domingo Este",
-  maps: "https://maps.app.goo.gl/FM3GRCGmMEFW9U6A6",
+  maps: "https://www.google.com/maps/dir/?api=1&destination=Our+Home+Zudelyn%2C+C.+30+29%2C+Santo+Domingo+Este+11704",
   inicio: "5:00 PM",
   ceremonia: "7:10 PM",
   tonos: [["vino", "Vino"], ["crema", "Crema"], ["arena", "Arena"]],
